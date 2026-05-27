@@ -166,16 +166,10 @@ Possible implementation tools:
 .
 ├── README.md
 ├── src/
-│   ├── diffusion_maps.py
-│   ├── anomaly_score.py
-│   ├── multiscale_sampling.py
-│   ├── extensions.py
-│   └── visualization.py
-├── notebooks/
-│   └── experiments.ipynb
-├── data/
-│   └── sample_images/
-├── results/
-│   ├── anomaly_maps/
-│   └── visualizations/
+│   ├── multiscale_diffusion_anomaly_detector.py
+│   └── run_multiscale_diffusion_dataset.py
+├── docs/
+│   ├── seminar.pdf
+│   ├── presentation.pdf
+│   └── reference_paper.pdf
 └── requirements.txt
